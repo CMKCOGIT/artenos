@@ -21,6 +21,7 @@ import {
   ArrowRight,
 } from 'lucide-react';
 import { useMarketplace } from '../store/marketplaceStore';
+import { APP_CONFIG } from '../config';
 
 interface CustomerLayoutProps {
   children: React.ReactNode;
@@ -665,9 +666,11 @@ export const CustomerLayout: React.FC<CustomerLayoutProps> = ({ children }) => {
           <div className="pt-8 border-t border-[#382B22] text-xs text-[#99887B] flex flex-col sm:flex-row items-center justify-between gap-4">
             <p>Artenós — Artesanato autêntico. © 2026. Todos os direitos reservados.</p>
             <div className="flex items-center gap-4 text-[11px]">
-              <span>Termos de Uso</span>
+              <button onClick={() => navigate('/termos')} className="hover:text-white hover:underline cursor-pointer">Termos de Uso</button>
               <span>·</span>
-              <span>Privacidade & LGPD</span>
+              <button onClick={() => navigate('/privacidade')} className="hover:text-white hover:underline cursor-pointer">Privacidade & LGPD</button>
+              <span>·</span>
+              <a href={`https://wa.me/${APP_CONFIG.assistedSignupWhatsApp}`} target="_blank" rel="noopener noreferrer" className="hover:text-white hover:underline">WhatsApp {APP_CONFIG.whatsAppDisplay}</a>
               <span>·</span>
               <button onClick={() => setIsOnboardingOpen(true)} className="text-[#E5A882] hover:underline cursor-pointer">
                 Tour Interativo

@@ -24,6 +24,7 @@ import { CustomerOrdersView } from './views/customer/CustomerOrdersView';
 import { CustomerFavoritesView } from './views/customer/CustomerFavoritesView';
 import { CustomerChatView } from './views/customer/CustomerChatView';
 import { CustomerProfileView } from './views/customer/CustomerProfileView';
+import { LegalDocumentView } from './views/customer/LegalDocumentView';
 
 // Artisan Views
 import { ArtisanDashboardView } from './views/artisan/ArtisanDashboardView';
@@ -266,6 +267,10 @@ const MarketplaceRouter: React.FC = () => {
     customerContent = <CustomerChatView />;
   } else if (cleanRoute.startsWith('/perfil')) {
     customerContent = <CustomerProfileView />;
+  } else if (cleanRoute === '/termos') {
+    customerContent = <LegalDocumentView document="termos" />;
+  } else if (cleanRoute === '/privacidade') {
+    customerContent = <LegalDocumentView document="privacidade" />;
   } else {
     customerContent = <CustomerHomeView />;
   }
