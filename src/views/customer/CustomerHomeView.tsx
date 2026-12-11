@@ -56,7 +56,7 @@ export const CustomerHomeView: React.FC = () => {
 
     submitCustomRequest({
       clientName: 'Comprador Artenós',
-      clientContact: 'contato@artenos.com.br',
+      clientContact: 'artenos.artesanato@gmail.com',
       description: customDesc,
       dimensions: customDim || 'Sob consulta com artesã',
       color: customCol,

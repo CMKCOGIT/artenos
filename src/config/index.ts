@@ -10,7 +10,7 @@ export const APP_CONFIG = {
   platformFeePercent: 10,
   assistedSignupWhatsApp: '5511925150088',
   whatsAppDisplay: '(11) 92515-0088',
-  supportEmail: 'contato@artenos.com.br',
+  supportEmail: 'artenos.artesanato@gmail.com',
   isDatabaseConnected: false,
   statusMessage: 'Esta funcionalidade será ativada após a conexão com o Supabase.',
 } as const;
