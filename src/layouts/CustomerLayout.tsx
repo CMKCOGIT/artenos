@@ -670,7 +670,7 @@ export const CustomerLayout: React.FC<CustomerLayoutProps> = ({ children }) => {
               <span>·</span>
               <button onClick={() => navigate('/privacidade')} className="hover:text-white hover:underline cursor-pointer">Privacidade & LGPD</button>
               <span>·</span>
-              <a href={`https://wa.me/${APP_CONFIG.assistedSignupWhatsApp}`} target="_blank" rel="noopener noreferrer" className="hover:text-white hover:underline">WhatsApp {APP_CONFIG.whatsAppDisplay}</a>
+              <a href={`https://wa.me/${APP_CONFIG.assistedSignupWhatsApp}`} target="_blank" rel="noopener noreferrer" aria-label={`WhatsApp ${APP_CONFIG.whatsAppDisplay}`} className="inline-flex items-center gap-1.5 hover:text-white hover:underline"><i className="bi bi-whatsapp text-[#25D366] text-sm" aria-hidden="true" />{APP_CONFIG.whatsAppDisplay}</a>
               <span>·</span>
               <button onClick={() => setIsOnboardingOpen(true)} className="text-[#E5A882] hover:underline cursor-pointer">
                 Tour Interativo
