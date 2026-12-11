@@ -905,7 +905,7 @@ INSERT INTO public.platform_settings (key, value, description) VALUES
 ('commission_percent', '{"value": 10, "unit": "percent"}', 'Taxa retida pela plataforma para manutenção e infraestrutura'),
 ('escrow_hold_days', '{"value": 7, "unit": "days"}', 'Dias de retenção do valor após a entrega do produto para proteção contra disputas'),
 ('shipping_carrier_default', '{"provider": "melhor_envio", "mode": "sandbox"}', 'Provedor padrão de cotação e etiquetas de frete'),
-('assisted_signup_phone', '{"whatsapp": "+55 85 99876-5432", "hours": "08:00 - 18:00"}', 'Canal oficial do programa de inclusão digital de artesãs')
+('assisted_signup_phone', '{"whatsapp": "+55 11 92515-0088", "hours": "08:00 - 18:00"}', 'Canal oficial do programa de inclusão digital de artesãs')
 ON CONFLICT (key) DO NOTHING;
 
 -- ============================================================================

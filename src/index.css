@@ -50,3 +50,21 @@ h1, h2, h3, .font-display {
     scroll-behavior: auto !important;
   }
 }
+
+/* Páginas legais (Termos de Uso e Política de Privacidade) */
+.legal-doc { font-size: 0.875rem; line-height: 1.7; color: #3D2E24; }
+.legal-doc h2 { font-size: 1.125rem; font-weight: 700; color: #2D241E; margin: 2rem 0 0.75rem; }
+.legal-doc h2:first-child { margin-top: 0; }
+.legal-doc h3 { font-family: var(--font-sans); font-size: 0.9rem; font-weight: 700; color: #8E3E19; margin: 1.25rem 0 0.5rem; }
+.legal-doc p { margin: 0 0 0.75rem; }
+.legal-doc ul, .legal-doc ol { margin: 0 0 0.75rem; padding-left: 1.5rem; }
+.legal-doc ul { list-style: disc; }
+.legal-doc ol { list-style: lower-alpha; }
+.legal-doc li { margin-bottom: 0.35rem; }
+.legal-doc li > p { margin: 0; }
+.legal-doc a { color: #8E3E19; text-decoration: underline; }
+.legal-doc a:hover { color: #733113; }
+.legal-doc .legal-table { overflow-x: auto; margin: 0 0 1rem; }
+.legal-doc table { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+.legal-doc td, .legal-doc th { border: 1px solid #EDE5D8; padding: 0.5rem 0.75rem; vertical-align: top; }
+.legal-doc tbody tr:first-child td { background: #F8F4EC; font-weight: 700; color: #2D241E; }
